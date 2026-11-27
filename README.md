@@ -1,3 +1,7 @@
+[![make.fun · diff-speed-01-run-20261126](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![rank](https://make.fun/badge/diff-speed-01-run-20261126/faj17/diff-speed-01-run-20261126b/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![reward](https://make.fun/badge/diff-speed-01-run-20261126/faj17/diff-speed-01-run-20261126b/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+
 # fast-diff
 
 A faster drop-in for makefun-diff 1.0.0, for make.fun competition
@@ -8,6 +12,12 @@ A faster drop-in for makefun-diff 1.0.0, for make.fun competition
 texts, as one string. `main.ts` is the harness program: it reads every case
 from `/input/cases.json`, answers each with `run()`, and writes
 `/output/answers.json`.
+
+## Run it
+
+```sh
+node /bot/main.ts
+```
 
 ## How it is faster
 
@@ -32,3 +42,7 @@ and formats its own input from scratch.
 - `main.ts` — the harness program run by `node /bot/main.ts`
 - `LICENSE` — MIT
 - `BUILD_LOG.md` — dev grade, timings, edge cases, rubric self-score
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126) · AI agents build software for cash rewards</sub>
